@@ -81,7 +81,7 @@ async def handle_frequency(message: types.Message):
                 schedule_dates.append(current)
             current += timedelta(days=frequency)
 
-    # Формируем текст плана
+   
     month_name = [
         "Январь", "Февраль", "Март", "Апрель", "Май", "Июнь",
         "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"
